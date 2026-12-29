@@ -1,6 +1,3 @@
-/* Góc Phím Chuột - kiểu của trang chủ */
-
-/* ===== Bộ nhận diện (giữ nguyên) ===== */
 * {
   box-sizing: border-box;
 }
@@ -87,8 +84,6 @@ h1 {
   font-size: 0.875rem;
   text-align: center;
 }
-
-/* ===== Bố cục ưu tiên điện thoại trước ===== */
 img {
   max-width: 100%;
   height: auto;
